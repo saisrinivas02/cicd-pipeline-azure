@@ -1,0 +1,6 @@
+# CVE-2025-47273 (setuptools PackageIndex path traversal)
+# False positive: reported from the python:3.12-slim base image's bundled SBOM,
+# which still lists setuptools 70.3.0. The setuptools actually installed in the
+# image is upgraded to >=78.1.1 in the Dockerfile and scans clean.
+# Review again when the base image updates its SBOM.
+CVE-2025-47273 exp:2027-03-01
